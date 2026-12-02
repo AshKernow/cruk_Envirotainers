@@ -157,6 +157,7 @@ dependencies:
   - libzlib
   - lz4-c
   - lzo
+  - mariadb-connector-c  # mysql.h + mariadb_config, needed to build RMySQL
   - minizip
   - muparser
   - ncurses

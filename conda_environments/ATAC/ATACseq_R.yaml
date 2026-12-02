@@ -26,6 +26,10 @@ dependencies:
   - openssl
   - freetype        # -lfreetype: systemfonts, textshaping, Cairo
   - fontconfig      # systemfonts, Cairo
+  - expat           # expat.pc: fontconfig.pc lists it in Requires.private, so
+                    # without it `pkg-config --cflags fontconfig` fails and
+                    # systemfonts can't find ft2build.h. r-base only pulls in
+                    # the runtime libexpat.
   - cairo           # Cairo
   - xorg-xorgproto  # X11/X.h etc. (protocol headers): Cairo's X11 backend
   - xorg-libx11     # -lX11: Cairo
@@ -41,6 +45,7 @@ dependencies:
   - glpk            # igraph
   - gmp             # igraph
   - gsl             # some Bioconductor deps (e.g. DirichletMultinomial)
+  - libuv           # uv.h, libuv.pc: fs (needed by sass/bslib/rmarkdown and most of the tidyverse/devtools tree)
   - zstd
   - libdeflate
   # All R CRAN and Bioconductor packages are installed manually via

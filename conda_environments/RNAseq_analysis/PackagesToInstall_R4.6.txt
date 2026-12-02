@@ -55,6 +55,7 @@ UpSetR
 XML
 xml2
 openxlsx
+RMySQL
 
 # Bioconductor (originally bioconductor-* in RNAseq_R.yaml)
 AnnotationDbi

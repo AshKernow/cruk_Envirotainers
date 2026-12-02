@@ -33,3 +33,4 @@ edgeR
 DESeq2
 excluderanges
 chromVAR
+universalmotif
